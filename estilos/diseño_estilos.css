@@ -17,7 +17,10 @@ p {
     line-height: 1.5;
 }
 
+
+
 ul {
-    list-style-type: disc;
+    /* Ejemplo de estilo para la lista (se usará en un commit posterior) */
+    list-style-type: disc; /* Tipo de viñeta */
     margin-left: 20px;
 }
